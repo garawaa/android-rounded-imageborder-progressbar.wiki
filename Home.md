@@ -3,4 +3,4 @@ Actually this is fork of https://github.com/mrwonderman/android-square-progressb
 * You can adjust corner radius
 * Now the imageview also has rounded corner feature. 
 * Migrated to jitpack.io from jcenter.bintray.com 
-* I removed the intermediate feature, I think this is less useful. So I instead it added counter clockwise direction.
+* I removed the intermediate feature, I think this is less useful. So instead it I added counter clockwise direction.
